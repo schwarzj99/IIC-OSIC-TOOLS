@@ -11,7 +11,7 @@ FROM ${TOOL_IMAGE_YOSYS} AS yosys
 FROM ${BASE_IMAGE_BUILD} AS checkrtl-yosys-plugin
 
 ARG CHECKRTL_YOSYS_PLUGIN_REPO_URL="https://github.com/chipsalliance/uhdm2rtlil.git"
-ARG CHECKRTL_YOSYS_PLUGIN_REPO_COMMIT="b42f2355ba970da1e38bed10aa2e08547a2ac85b"
+ARG CHECKRTL_YOSYS_PLUGIN_REPO_COMMIT="01ade7d2dcb9a7e7e9710c6ea5d1a7b184ff5de9"
 ARG CHECKRTL_YOSYS_PLUGIN_NAME="checkrtl-yosys-plugin"
 
 COPY --from=yosys	${TOOLS}    ${TOOLS}
