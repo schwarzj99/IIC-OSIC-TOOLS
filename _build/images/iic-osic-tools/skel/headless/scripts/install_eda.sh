@@ -76,35 +76,35 @@ pip3 install $PIP_FLAGS \
 	cocotb==2.1.0 \
 	cocotbext-ams==0.1.0 \
 	edalize==0.6.8 \
-	fault-dft==0.9.4 \
+	fault-dft==0.10.0 \
 	fusesoc==2.4.7 \
-	gds2palace==0.15.0 \
+	gds2palace==0.17.1 \
 	gdsfactory==9.51.0 \
 	gdspy==1.6.13 \
 	jsonschema2md==1.7.0 \
-	kpex==0.15.0 \
+	kpex==0.17.0 \
 	kpex-plugin-elmer==0.3.1 \
-	kpex-plugin-gmsh==0.3.1 \
-	kpex-plugin-kqcircuits==0.4.0 \
-	kpex-plugin-palace==0.4.1 \
+	kpex-plugin-gmsh==0.4.1 \
+	kpex-plugin-kqcircuits==0.5.0 \
+	kpex-plugin-palace==0.5.1 \
 	klayout-vector-file-export-cli==0.5 \
 	lctime==0.0.26 \
 	librelane==3.1.0.dev8 \
-	najaeda==0.8.5 \
-	prep-ic==0.2.2 \
+	najaeda==0.8.12 \
+	prep-ic==0.2.4 \
 	pygmid==1.2.12 \
 	pyopus==0.17 \
 	pyrtl==1.0.3 \
 	pyuvm==5.0.0 \
 	pyverilog==1.3.0 \
-	qutip==5.3.1 \
+	qutip==5.4.0 \
 	"schemdraw[svgmath]==0.23" \
 	scikit-rf==2.3.0 \
-	setupEM==0.24.0 \
+	setupEM==0.27.0 \
 	setuptools-git-versioning==3.2.2 \
-	siliconcompiler==0.39.1 \
+	siliconcompiler==0.39.2 \
 	snp2le==0.2.2 \
-	spicelib==1.6.4 \
+	spicelib==1.6.5 \
 	spyci==1.0.2 \
 	versiontag==1.2.0
 
